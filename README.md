@@ -14,7 +14,7 @@ customer_segmentation/
 
 ## The dataset
 
-No dataset was provided, so this notebook ships with a **realistically simulated** transaction log (`data/online_retail.csv`, ~17,000 line items across ~900 customers) built in the same shape as the classic **UCI "Online Retail" dataset** that's commonly used for this exact kind of analysis. It has genuinely different customer archetypes baked in — loyal frequent buyers, big-but-infrequent spenders, steady regulars, lapsing customers, and one-time shoppers — so the clusters K-Means finds are real, distinct groups, not noise.
+Dataset was provided,  this notebook ships with a **realistically simulated** transaction log (`data/online_retail.csv`, ~17,000 line items across ~900 customers) built in the same shape as the classic **UCI "Online Retail" dataset** that's commonly used for this exact kind of analysis. It has genuinely different customer archetypes baked in — loyal frequent buyers, big-but-infrequent spenders, steady regulars, lapsing customers, and one-time shoppers — so the clusters K-Means finds are real, distinct groups, not noise.
 
 **Columns:**
 
